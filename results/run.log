@@ -1,0 +1,48 @@
+Toy regression: {
+  "in_range": {
+    "MSE ensemble (5)": {
+      "rmse": 3.917452861929908,
+      "mean_std": 0.8678009006903336,
+      "coverage_95": 0.362,
+      "mixture_nll": null
+    },
+    "Gaussian NLL single": {
+      "rmse": 3.979419865089692,
+      "mean_std": 1.9226803935046937,
+      "coverage_95": 0.659,
+      "mixture_nll": 3.9632394854750035
+    },
+    "Gaussian NLL ensemble (5)": {
+      "rmse": 4.079958835678993,
+      "mean_std": 2.0197023682341633,
+      "coverage_95": 0.698,
+      "mixture_nll": 3.992622033325008
+    }
+  },
+  "out_of_range": {
+    "MSE ensemble (5)": {
+      "rmse": 35.34606794259812,
+      "mean_std": 6.5045493854091125,
+      "coverage_95": 0.21,
+      "mixture_nll": null
+    },
+    "Gaussian NLL single": {
+      "rmse": 47.84894173029719,
+      "mean_std": 4.039434266935583,
+      "coverage_95": 0.073,
+      "mixture_nll": 69.83288680479687
+    },
+    "Gaussian NLL ensemble (5)": {
+      "rmse": 50.297160479812376,
+      "mean_std": 4.070805419153234,
+      "coverage_95": 0.044,
+      "mixture_nll": 32.745207900588554
+    }
+  }
+}
+MNIST member 42 {'accuracy': 0.9668, 'nll': 0.12376491725444794, 'brier': 0.00528963026811559, 'ece': 0.012768125897645907, 'entropy': 0.06544288247823715, 'confidence': 0.9776626825332642}
+MNIST member 43 {'accuracy': 0.9683, 'nll': 0.11022190004587173, 'brier': 0.0048532792080053936, 'ece': 0.009233926185965507, 'entropy': 0.06700174510478973, 'confidence': 0.976999819278717}
+MNIST member 44 {'accuracy': 0.9656, 'nll': 0.12022319436073303, 'brier': 0.005317327848645836, 'ece': 0.011274294477701194, 'entropy': 0.07063230127096176, 'confidence': 0.9763191342353821}
+MNIST member 45 {'accuracy': 0.9659, 'nll': 0.11441579461097717, 'brier': 0.005197445098524171, 'ece': 0.013159609118103991, 'entropy': 0.06205357238650322, 'confidence': 0.978477954864502}
+MNIST member 46 {'accuracy': 0.9686, 'nll': 0.10836776345968246, 'brier': 0.00495130663725294, 'ece': 0.010158238559961293, 'entropy': 0.06552115827798843, 'confidence': 0.9774996042251587}
+Finished in 18.2 seconds.
